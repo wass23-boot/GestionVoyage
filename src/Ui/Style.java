@@ -276,7 +276,7 @@ public class Style {
 
             java.awt.image.BufferedImage logo = chargerLogo();
             avecLogo = (logo != null);
-            if (avecLogo) add(new LogoComposant(logo, 64), BorderLayout.WEST);
+            if (avecLogo) add(new LogoComposant(logo, 64), BorderLayout.EAST);
         }
 
         @Override
@@ -291,7 +291,7 @@ public class Style {
             g2.fillRect(0, h - 2, w, 2);
             // fine séparation entre le logo et les titres
             if (avecLogo) {
-                int x = textes.getX() - 10;
+                int x = textes.getX() + textes.getWidth() + 10;
                 g2.setColor(new Color(255, 255, 255, 45));
                 g2.drawLine(x, 16, x, h - 16);
             }
